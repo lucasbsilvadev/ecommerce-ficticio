@@ -12,7 +12,7 @@ export const produtos = {
     { nome: "Itaipava", preco: "29,00", imagem: "/images/catalog/cervejas/itaipava-269ml.webp", categoria: "Cervejas", subcategoria: "Lata" },
     { nome: "Spaten", preco: "54,00", imagem: "/images/catalog/cervejas/spaten-350ml.webp", categoria: "Cervejas", subcategoria: "Latão" },
     { nome: "Stella Artois", preco: "44,00", imagem: "/images/catalog/cervejas/stella-artouis-long-neck.webp", categoria: "Cervejas", subcategoria: "Long Neck" },
-    { nome: "Stella Artois Lata", preco: "44,00", imagem: "/images/catalog/cervejas/stella-artouis-lata.webp", categoria: "Cervejas", subcategoria: "Lata" },
+    { nome: "Stella Artois Lata", preco: "38,00", imagem: "/images/catalog/cervejas/stella-artouis-lata.webp", categoria: "Cervejas", subcategoria: "Lata" },
     { nome: "Stella Artois Pure Gold", preco: "44,00", imagem: "/images/catalog/cervejas/stella-artouis-gold-long-neck.webp", categoria: "Cervejas", subcategoria: "Long Neck" }
   ],
   vodkas: [
@@ -30,8 +30,8 @@ export const produtos = {
     { nome: "Monster", preco: "12,00", imagem: "/images/catalog/energeticos/monster-tradicional.webp", categoria: "Energéticos", subcategoria: "Lata" }
   ],
   semAlcool: [
-    { nome: "Água sem Gás", preco: "3,00", imagem: "/images/catalog/sem-alcool/agua-sem-gas.webp", categoria: "Sem Álcool", subcategoria: "Garrafa" },
-    { nome: "Água com Gás", preco: "3,00", imagem: "/images/catalog/sem-alcool/agua-com-gas.webp", categoria: "Sem Álcool", subcategoria: "Garrafa" },
+    { nome: "Água sem Gás", preco: "3,00", imagem: "/images/catalog/sem-alcool/agua-sem-gas.webp", categoria: "Sem Álcool", subcategoria: "600ml" },
+    { nome: "Água com Gás", preco: "3,00", imagem: "/images/catalog/sem-alcool/agua-com-gas.webp", categoria: "Sem Álcool", subcategoria: "600ml" },
     { nome: "Água de coco 1L", preco: "10,00", imagem: "/images/catalog/sem-alcool/agua-de-coco-1l.webp", categoria: "Sem Álcool", subcategoria: "1L" },
     { nome: "Del Valle Uva 1L", preco: "12,00", imagem: "/images/catalog/sem-alcool/delvalle-uva-1l.webp", categoria: "Sem Álcool", subcategoria: "1L" },
     { nome: "Del Valle Pêssego 1L", preco: "12,00", imagem: "/images/catalog/sem-alcool/delvalle-pessego-1l.webp", categoria: "Sem Álcool", subcategoria: "1L" },
