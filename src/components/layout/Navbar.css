@@ -5,10 +5,11 @@
   display: flex;
   align-items: center;
   gap: var(--sp-3);
-  padding: var(--sp-3) var(--sp-4);
+  padding: var(--sp-2) var(--sp-4); /* Reduzi um pouco o padding vertical */
   background: linear-gradient(90deg, var(--color-brand), #3b82f6);
   color: var(--color-text-inverse);
   box-shadow: var(--shadow-sm);
+  min-height: 72px; /* Garante uma altura mínima para a barra */
 }
 
 .navbar__icon-btn {
@@ -33,26 +34,28 @@
 
 .navbar__brand {
   display: flex;
-  flex-direction: column;
-  line-height: 1.1;
+  align-items: center;
   flex: 1;
   min-width: 0;
   background: transparent;
   border: none;
   color: inherit;
-  text-align: left;
   padding: 0;
   cursor: pointer;
 }
-.navbar__brand-mark {
-  font-size: var(--fs-xl);
-  font-weight: 800;
-  letter-spacing: .02em;
+
+/* NOVA CLASSE PARA CONTROLAR A LOGO */
+.navbar__logo {
+  height: 56px; /* Ajuste este valor: 48px, 56px ou 64px */
+  width: auto;
+  object-fit: contain;
+  /* Se a logo for redonda, o border-radius ajuda a limpar as bordas */
+  border-radius: 50%; 
+  transition: transform var(--transition-fast);
 }
-.navbar__brand-sub {
-  font-size: var(--fs-xs);
-  opacity: .85;
-  font-weight: 500;
+
+.navbar__brand:hover .navbar__logo {
+  transform: scale(1.03); /* Efeito sutil de zoom */
 }
 
 .navbar__nav {

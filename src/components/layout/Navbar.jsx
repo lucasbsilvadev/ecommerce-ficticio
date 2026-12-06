@@ -35,8 +35,12 @@ export default function Navbar({ current, onNavigate, onOpenCart, cartCount }) {
         onClick={() => handleNav("catalog")}
         aria-label="Ir para o catálogo"
       >
-        <span className="navbar__brand-mark">GELADA</span>
-        <span className="navbar__brand-sub">Depósito de Bebidas</span>
+        {/* LOGO AQUI */}
+        <img 
+          src="/logo-gelada.png" 
+          alt="Gelada Distribuidora" 
+          className="navbar__logo" 
+      />
       </button>
 
       <nav className="navbar__nav" aria-label="Navegação principal">
