@@ -1,3 +1,10 @@
+.cat-filter-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
 .cat-filter {
   display: flex;
   gap: var(--sp-2);
@@ -5,8 +12,18 @@
   padding: var(--sp-2) var(--sp-4);
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+  width: 100%;
 }
-.cat-filter::-webkit-scrollbar { display: none; }
+
+.cat-filter::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-filter.is-grabbing {
+  cursor: grabbing;
+}
 
 .cat-filter__btn {
   flex-shrink: 0;
@@ -17,12 +34,56 @@
   padding: 8px var(--sp-4);
   font-size: var(--fs-sm);
   font-weight: 500;
-  transition: all var(--transition-fast);
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
   min-height: 36px;
+  cursor: inherit;
 }
-.cat-filter__btn:hover { background: var(--color-brand-soft); }
+
+.cat-filter__btn:hover {
+  background: var(--color-brand-soft);
+}
+
 .cat-filter__btn.is-active {
   background: var(--color-brand);
   color: var(--color-text-inverse);
   border-color: var(--color-brand);
+}
+
+/* Setas laterais com fundo para indicar que há mais categorias */
+.cat-filter__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-brand-strong);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.cat-filter__arrow:hover {
+  background: var(--color-brand-soft);
+}
+
+.cat-filter__arrow--left {
+  left: 6px;
+}
+
+.cat-filter__arrow--right {
+  right: 6px;
+}
+
+/* No mobile (touch), esconde as setas para não cobrir as pílulas */
+@media (hover: none) and (pointer: coarse) {
+  .cat-filter__arrow {
+    display: none;
+  }
 }
