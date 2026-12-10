@@ -26,7 +26,17 @@ export const produtos = {
     { nome: "Nevada Gengibre", preco: "16,00", imagem: "/images/catalog/destilados/nevada-gengibre.webp", categoria: "Destilados", subcategoria: "Coquetel" }
   ],
   energeticos: [
+
+    // garrafas
+
     { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-tradicional.webp", categoria: "Energéticos", subcategoria: "Garrafa" },
+    { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-maca-verde.webp", categoria: "Energéticos", subcategoria: "Garrafa" },
+    { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-morango-melancia.webp", categoria: "Energéticos", subcategoria: "Garrafa" },
+    { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-melancia.webp", categoria: "Energéticos", subcategoria: "Garrafa" }, 
+    { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-tropical.webp", categoria: "Energéticos", subcategoria: "Garrafa" }, 
+    { nome: "Baly", preco: "18,00", imagem: "/images/catalog/energeticos/baly-maca-verde.webp", categoria: "Energéticos", subcategoria: "Garrafa" }, 
+   
+    // latas
     { nome: "Monster", preco: "12,00", imagem: "/images/catalog/energeticos/monster-tradicional.webp", categoria: "Energéticos", subcategoria: "Lata" }
   ],
   semAlcool: [
@@ -58,7 +68,10 @@ export const produtos = {
     { nome: "Gin Rocks", preco: "45,00", imagem: "/images/catalog/gin/gin-rocks.webp", categoria: "Gin", subcategoria: "Garrafa" }
   ],
   combos: [
-    { nome: "Orloff Tradicional", preco: "55,00", imagem: "/images/catalog/combos/combo-orloff-tradicional.webp", categoria: "Combos", subcategoria: "Combo" }
+    { nome: "Orloff + Gelo + Baly", preco: "55,00", imagem: "/images/catalog/combos/combo-orloff-tradicional.webp", categoria: "Combos", subcategoria: "Combo" },
+    { nome: "Smirnoff + Gelo + Baly", preco: "65,00", imagem: "/images/catalog/combos/combo-smirnoff.webp", categoria: "Combos", subcategoria: "Combo" }
+ 
+ 
   ],
   salgadinhos: [
     { nome: "Doritos", preco: "20,00", imagem: "/images/catalog/salgadinhos/doritos.webp", categoria: "Salgadinhos", subcategoria: "Salgadinho" },
@@ -76,7 +89,8 @@ export const produtos = {
   gelo: [
     { nome: "Gelo de Coco Tradicional", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
     { nome: "Gelo de Coco Melancia", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco-melancia.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
-    { nome: "Gelo de Coco Maçã Verde", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco-maca-verde.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" }
+    { nome: "Gelo de Coco Maçã Verde", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco-maca-verde.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
+    { nome: "Gelo 4kg", preço: "10,00", imagem: '/images/catalog/gelo/gelo-4kg.webp', categoria: "Gelo", subcategoria: "Gelo Tradicional" }
   ],
   churrasco: [
     { nome: "Carvão Astral", preco: "15,00", imagem: "/images/catalog/churrasco/carvao-astral.webp", categoria: "Churrasco", subcategoria: "Carvão" }
@@ -106,7 +120,7 @@ export const subcategorias = {
   Combos: ["Todos", "Combo"],
   Salgadinhos: ["Todos", "Salgadinho"],
   Doces: ["Todos", "Doce"],
-  Gelo: ["Todos", "Gelo de Coco"],
+  Gelo: ["Todos", "Gelo Tradicional", "Gelo de Coco"],
   Churrasco: ["Todos", "Carvão"],
   Tabacaria: ["Todos", "Cigarro", "Essência", "Seda"]
 };
