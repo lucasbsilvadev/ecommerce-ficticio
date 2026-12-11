@@ -90,7 +90,7 @@ export const produtos = {
     { nome: "Gelo de Coco Tradicional", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
     { nome: "Gelo de Coco Melancia", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco-melancia.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
     { nome: "Gelo de Coco Maçã Verde", preco: "5,00", imagem: "/images/catalog/gelo/gelo-de-coco-maca-verde.webp", categoria: "Gelo", subcategoria: "Gelo de Coco" },
-    { nome: "Gelo 4kg", preço: "10,00", imagem: '/images/catalog/gelo/gelo-4kg.webp', categoria: "Gelo", subcategoria: "Gelo Tradicional" }
+    { nome: "Gelo 4kg", preco: "10,00", imagem: '/images/catalog/gelo/gelo-4kg.webp', categoria: "Gelo", subcategoria: "Gelo Tradicional" }
   ],
   churrasco: [
     { nome: "Carvão Astral", preco: "15,00", imagem: "/images/catalog/churrasco/carvao-astral.webp", categoria: "Churrasco", subcategoria: "Carvão" }
